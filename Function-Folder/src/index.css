@@ -1,0 +1,25 @@
+.inp{
+  padding: 5px;
+  background-color:gray;
+}
+.box{
+  height: 300px;
+  width: 300px;
+  background-color: red;
+}
+.Page1{
+  height: 100vh;
+  width: 100%;
+  background-color: gray;
+}
+.Page2{
+  height: 100vh;
+  width: 100%;
+  background-color: green;
+}
+
+.Page3{
+  height: 100vh;
+  width: 100%;
+  background-color:blueviolet;
+}

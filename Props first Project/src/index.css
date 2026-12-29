@@ -1,0 +1,104 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+html,
+body{
+  height: 100%;
+  width: 100%;
+}
+.Parent{
+  height: 100%;
+  width: 100%;
+  background-color: #111;
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  justify-content: space-around;
+}
+.Card{
+  height: 400px;
+  width: 300px;
+  background-color:#fff;
+  border-radius: 30px;
+position: relative;
+  margin: 60px 40px;
+
+}
+.top img{
+  
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  margin: 20px 20px;
+  border: 1px solid gray;
+  /* box-shadow: 4px 4px 2px 5px gray; */
+}
+.top button{
+  position: absolute;
+  right: 30px;
+  top: 25px;
+  padding: 8px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  border: 1px solid gray;
+  border-radius: 10px;
+  /* background-color:rgba(128, 128, 128, 0.151); */
+}
+.center h3{
+  position: absolute;
+  left: 40px;
+  font-size: 20px;
+  padding: 10px 5px;
+}
+.center span{
+  color: gray;
+  font-size: 15px;
+  gap: 40px;
+}
+.center h2{
+  position: absolute;
+  left: 10px;
+  padding:45px ;
+  font-size: 20px;
+  font-weight: bold;
+}
+.time{
+  display:flex;
+}
+.time{
+  position: absolute;
+  margin: 80px 20px;
+  left: 30px;
+}
+.time button{
+  padding:8px;
+  margin: 17px;
+  border-radius: 10px;
+  font-weight: bold;
+  border:1px solid gray;
+}
+.location{
+  position: absolute;
+  bottom:50px;
+  left:30px;
+  border-top: 1px solid gray;
+  width: 80%;
+  padding-top: 10px;
+}
+.app button{
+  position: absolute;
+  bottom: 50px;
+  right:35px;
+  padding: 8px;
+  border-radius: 10px;
+  font-weight: bold;
+  background: #111;
+  color: white;
+  border: none;
+}
